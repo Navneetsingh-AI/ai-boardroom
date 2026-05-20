@@ -2,6 +2,8 @@
 
 > You bring the problem. The whole company works on it.
 
+![AI Boardroom in action](demo.gif)
+
 A complete AI executive team built as a Claude Code plugin. One CEO orchestrator. Five C-suite executives. Sixteen specialists. Every seat filled. No salary. No ego. No missed context.
 
 **Built by [Navneet Singh](https://github.com/Navneetsingh-AI)**
@@ -47,23 +49,17 @@ Controller  Growth        SDR          Backend
 
 ---
 
-## Install — 2 minutes
+## Install — 30 seconds
 
-### Requirements
-- [Claude Code](https://claude.ai/code) installed
-- Any project folder open in Claude Code
-
-### Setup
+**Requires:** [Claude Code](https://claude.ai/code)
 
 ```bash
-# Clone into your global Claude commands folder
 git clone https://github.com/Navneetsingh-AI/ai-boardroom.git
-
-# Copy commands to Claude Code global location
-cp ai-boardroom/.claude/commands/*.md ~/.claude/commands/
+cd ai-boardroom
+bash install.sh
 ```
 
-Open Claude Code from any folder. Type `/` — you will see all 10 commands in the dropdown.
+Open Claude Code from any folder. Type `/` — all 10 commands appear in the dropdown instantly.
 
 ---
 
