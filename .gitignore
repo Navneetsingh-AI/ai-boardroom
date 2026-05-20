@@ -1,0 +1,21 @@
+# Video files
+*.mp4
+*.mov
+*.avi
+
+# Mac system files
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Node
+node_modules/
+
+# Python
+__pycache__/
+*.pyc
+.env
+
+# IDE
+.vscode/
+.idea/
