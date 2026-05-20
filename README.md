@@ -174,15 +174,6 @@ This is the architecture that prevents the most common AI failure mode: sycophan
 
 ---
 
-## Built on the shoulders of
-
-- [garrytan/gstack](https://github.com/garrytan/gstack) — persona-first prompt structure
-- [wshobson/agents](https://github.com/wshobson/agents) — agent quality bar and domain coverage
-- [alirezarezvani/claude-skills](https://github.com/alirezarezvani/claude-skills) — C-suite voice and forcing question patterns
-- AutoGen Magentic-One — Task Ledger and Progress Ledger pattern
-
----
-
 ## License
 
 MIT — use it, fork it, build on it.
