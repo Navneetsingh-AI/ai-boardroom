@@ -61,6 +61,8 @@ bash install.sh
 
 Open Claude Code from any folder. Type `/` — all 10 commands appear in the dropdown instantly.
 
+**See it first:** [three full example outputs](examples/README.md) on pricing, unit economics and a contract decision.
+
 ---
 
 ## Commands
@@ -167,6 +169,12 @@ This is the architecture that prevents the most common AI failure mode: sycophan
 | CrewAI orchestration | 🔜 Building | Autonomous execution — one command, full report |
 | n8n visual canvas | 🔜 Building | Watch the org chart execute as nodes in real time |
 | Vapi voice call | 🔜 Building | The CEO calls you with the verdict after every run |
+
+---
+
+## Contributing
+
+You don't need to write code to help. Report a weak answer, sharpen a role or add an example. Start with [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ---
 
