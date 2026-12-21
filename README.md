@@ -1,10 +1,10 @@
-# AI Boardroom — 22 Agents. One Company.
+# AI Boardroom — 21 Agents. One Company.
 
 > You bring the problem. The whole company works on it.
 
 ![AI Boardroom in action](demo.gif)
 
-A complete AI executive team built as a Claude Code plugin. One CEO orchestrator. Five C-suite executives. Sixteen specialists. Every seat filled. No salary. No ego. No missed context.
+A complete AI executive team built as a Claude Code plugin. One CEO orchestrator. Five C-suite executives. Fifteen specialists. Every seat filled. No salary. No ego. No missed context.
 
 **Built by [Navneet Singh](https://github.com/Navneetsingh-AI)**
 
@@ -45,7 +45,7 @@ Controller  Growth        SDR          Backend
                                       Designer
 ```
 
-**22 agents. Every seat filled.**
+**21 agents. Every seat filled.**
 
 ---
 
@@ -165,7 +165,7 @@ This is the architecture that prevents the most common AI failure mode: sycophan
 
 | Layer | Status | Description |
 |---|---|---|
-| Claude Code plugin | ✅ Live | Slash commands, 22 agents, 10 commands |
+| Claude Code plugin | ✅ Live | Slash commands, 21 agents, 10 commands |
 | CrewAI orchestration | 🔜 Building | Autonomous execution — one command, full report |
 | n8n visual canvas | 🔜 Building | Watch the org chart execute as nodes in real time |
 | Vapi voice call | 🔜 Building | The CEO calls you with the verdict after every run |

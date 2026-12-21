@@ -1,6 +1,6 @@
 # csuite
 
-This is the AI C-Suite plugin. You have access to a 22-agent executive team.
+This is the AI C-Suite plugin. You have access to a 21-agent executive team.
 
 ## IMPORTANT — How to execute commands
 

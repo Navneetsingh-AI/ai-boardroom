@@ -1,7 +1,7 @@
 {
   "name": "csuite",
   "version": "1.0.0",
-  "description": "A 22-agent AI C-Suite system. One input. Full executive team output. CEO orchestrates CFO, CMO, CRO, CPO, and CHRO — each with their own specialist team.",
+  "description": "A 21-agent AI C-Suite system. One input. Full executive team output. CEO orchestrates CFO, CMO, CRO, CPO, and CHRO — each with their own specialist team.",
   "author": "Navneet Singh",
   "license": "MIT",
   "skills": [
